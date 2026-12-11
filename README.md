@@ -85,26 +85,6 @@ else:
 
 ## Output
 
-```text
-5 6 7 2 3 1 8 9
-X P(X=x) Obs.Fr Exp.Fr xi
----------------------------
-0.00 0.006 0.00 0.05 0.05
-1.00 0.030 1.00 0.24 2.35
-2.00 0.078 1.00 0.62 0.23
-3.00 0.133 1.00 1.07 0.00
-4.00 0.171 0.00 1.37 1.37
-5.00 0.175 1.00 1.40 0.12
-6.00 0.150 1.00 1.20 0.03
-7.00 0.110 1.00 0.88 0.02
-8.00 0.070 1.00 0.56 0.34
-9.00 0.040 1.00 0.32 1.45
----------------------------
-Calculated value of Chi square is 5.94
-Table value of chi square at 1 level is 21.67
-The given data can be fitted in poisson Distribution at 1% LOS
-```
-
 ![Output](output.png)
 
 ## Results
