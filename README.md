@@ -105,7 +105,7 @@ Table value of chi square at 1 level is 21.67
 The given data can be fitted in poisson Distribution at 1% LOS
 ```
 
-<!-- Paste output screenshot here if needed -->
+![Output](output.png)
 
 ## Results
 
