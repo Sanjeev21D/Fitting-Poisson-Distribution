@@ -30,15 +30,15 @@ $$
 1. Compute $\text{mean} = \frac{\sum fx}{N}, \quad N = \sum f$.
 2. Calculate the expected frequencies from the probability mass function
 
-   $$
+   ```math
    P(X = x) = e^{-\lambda} \frac{\lambda^x}{x!}, \quad x = 0, 1, 2, \dots
-   $$
+   ```
 
 3. Calculate the expected frequencies
 
-   $$
+   ```math
    N \times P(X = x), \quad x = 0, 1, 2, \dots n
-   $$
+   ```
 
 4. Calculate $\chi^2 = \sum \frac{(O - E)^2}{E}$, where $O$ and $E$ are observed and expected frequencies
 5. Test $\chi^2$ at 1% level of significance and write the conclusion
